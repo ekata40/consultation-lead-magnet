@@ -39,7 +39,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body>
         <noscript>
           <img
-            src="https://www.facebook.com/tr?id=2321381885071047&ev=PageView&noscript=1"
+            src="https://www.facebook.com/tr?id=1478677750434919&ev=PageView&noscript=1"
             width={1}
             height={1}
             style={{ display: "none" }}
