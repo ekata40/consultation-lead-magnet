@@ -10,11 +10,6 @@ export default function HomePage() {
   return (
     <>
       <Header />
-      <nav className="social-links" aria-label="Social media">
-        {socialLinks.map(({ label, url }) => (
-          <a key={label} href={url} target="_blank" rel="noopener noreferrer">{label}</a>
-        ))}
-      </nav>
       <main>
         <Hero />
         <Problem />
@@ -25,6 +20,11 @@ export default function HomePage() {
       <footer className="site-footer">
         <a href="/" className="footer-brand">unity<span>.</span></a>
         <span>Clearer marketing starts with a conversation.</span>
+        <nav className="social-links" aria-label="Social media">
+          {socialLinks.map(({ label, url }) => (
+            <a key={label} href={url} target="_blank" rel="noopener noreferrer">{label}</a>
+          ))}
+        </nav>
       </footer>
     </>
   );

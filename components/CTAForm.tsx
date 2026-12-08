@@ -39,7 +39,7 @@ const flodeskFields: Record<keyof FormData, string> = {
   email: "email",
   whatsapp: "fields.whatsappNumber",
   businessName: "fields.businessName",
-  url: "fields.websiteOrFacebookLink",
+  url: "fields.websiteFacebookLink",
   message: "fields.anythingYouWantToSay"
 };
 

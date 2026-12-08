@@ -37,6 +37,11 @@ export default function ThankYouPage() {
           >
             <source src="/thank-you-video.mp4" type="video/mp4" />
           </video>
+          <p className="thankyou-copy">
+            <a className="thankyou-link" href="https://youtube.com/shorts/1zdWOsr737I" target="_blank" rel="noopener noreferrer">
+              Watch on YouTube Shorts
+            </a>
+          </p>
           <a className="button button-whatsapp" href={whatsappHref} target="_blank" rel="noopener noreferrer">
             <MessageIcon className="button-icon" /> Message Us on WhatsApp
           </a>
