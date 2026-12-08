@@ -17,4 +17,4 @@ Import this project into Vercel and deploy with the default Next.js settings. Se
 
 The consultation form submits to the Flodesk form in `components/consultation-flodesk.json`. The Full Name field maps to Flodesk’s First Name field. The website or Facebook link and message are required by the supplied Flodesk form.
 
-In Flodesk, assign the consultation form to your segment and publish the workflow with that segment as its trigger. The supplied embed has double opt-in enabled. Test with a fresh email address you control, click the confirmation link, then check that the subscriber joins the segment and enters the workflow. [Flodesk workflow setup](https://help.flodesk.com/en/articles/4405825)
+In Flodesk, assign the consultation form to your segment and publish the workflow with that segment as its trigger. The supplied embed has double opt-in disabled. Test with a fresh email address you control and check that the subscriber joins the segment and enters the workflow. [Flodesk workflow setup](https://help.flodesk.com/en/articles/4405825)
