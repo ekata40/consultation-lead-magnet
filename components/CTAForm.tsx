@@ -30,7 +30,7 @@ const fieldLabels: Record<keyof FormData, string> = {
   email: "Active Email",
   whatsapp: "WhatsApp Number",
   businessName: "Business Name",
-  url: "Website or Facebook URL",
+  url: "Website or Facebook link",
   message: "Anything You Want to Say",
 };
 
@@ -46,7 +46,6 @@ const flodeskFields: Record<keyof FormData, string> = {
 const fieldTypes: Partial<Record<keyof FormData, string>> = {
   email: "email",
   whatsapp: "tel",
-  url: "url",
 };
 
 const placeholders: Record<keyof FormData, string> = {
@@ -54,7 +53,7 @@ const placeholders: Record<keyof FormData, string> = {
   email: "you@yourbusiness.com",
   whatsapp: "+977 98XXXXXXXX",
   businessName: "Your business name",
-  url: "https://yourwebsite.com",
+  url: "example.com or facebook.com/yourpage",
   message: "Tell us a little about what you’re working on…",
 };
 
@@ -72,8 +71,8 @@ function validate(values: FormData): FormErrors {
   if (values.whatsapp && !/^[+\d][\d\s().-]{6,}$/.test(values.whatsapp.trim())) {
     errors.whatsapp = "Enter a valid WhatsApp number.";
   }
-  if (values.url && !/^https?:\/\//i.test(values.url)) {
-    errors.url = "Include http:// or https:// in the link.";
+  if (values.url.trim() && !/^(?:https?:\/\/)?(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}(?:[/?#]\S*)?$/i.test(values.url.trim())) {
+    errors.url = "Enter a website or Facebook link, like example.com or facebook.com/yourpage.";
   }
   return errors;
 }
@@ -159,7 +158,7 @@ export default function CTAForm() {
                           maxLength={255}
                           type={fieldTypes[field] || "text"}
                           autoComplete={field === "fullName" ? "name" : field === "email" ? "email" : field === "whatsapp" ? "tel" : field === "businessName" ? "organization" : "url"}
-                          inputMode={field === "whatsapp" ? "tel" : undefined}
+                          inputMode={field === "whatsapp" ? "tel" : field === "url" ? "url" : undefined}
                           placeholder={placeholders[field]}
                           value={values[field]}
                           onChange={(event) => updateField(field, event.target.value)}
