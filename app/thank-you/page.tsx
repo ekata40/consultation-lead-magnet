@@ -31,7 +31,8 @@ export default function ThankYouPage() {
           <video
             className="thankyou-video"
             aria-label="What happens after you request a consultation"
-            preload="metadata"
+            autoPlay
+            muted
             playsInline
             controls
           >
